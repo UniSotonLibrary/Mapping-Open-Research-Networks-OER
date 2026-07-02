@@ -9,7 +9,7 @@ format: html
 
 Cite this resource as:
 
-Vidovic, S.U. (2026) *Mapping Open Research Networks: An OER for Network Analysis on Open Research Practices and Infrastructures*. Available at: <https://unisotonlibrary.github.io/> .
+Vidovic, S.U. (2026) *Mapping Open Research Networks: An OER for Network Analysis on Open Research Practices and Infrastructures*. Available at: <https://https://unisotonlibrary.github.io/Mapping-Open-Research-Networks-OER/> .
 
 ``` {.bib}
 @online{vidovic_2026,
