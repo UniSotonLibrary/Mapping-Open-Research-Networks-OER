@@ -1,0 +1,34 @@
+Template Email: Mapping Open and Reproducible Research Activity
+
+Subject: Help us map open and reproducible research activity across [Institution Name]
+
+
+Dear colleagues,
+The [Institution Name] [team name] is undertaking a project to map open and reproducible research activity across our institution.
+As part of this work, we will conduct a network analysis to better understand the people, groups, initiatives, services, training programmes, infrastructures, and collaborations that support open and reproducible research. The resulting network map and infographic will help us:
+
+- Showcase strengths and examples of good practice.
+- Improve visibility of activities across the institution.
+- Identify opportunities for collaboration and support.
+- Inform future strategic planning and evaluation of research culture.
+
+We are seeking information about "pockets of excellence" in transparent, open and reproducible research. These may include:
+
+- Research groups implementing innovative open research practices.
+- Open science or reproducibility initiatives.
+- Research software projects.
+- FAIR data activities.
+- Open access or research data services.
+- Training programmes and workshops.
+- Discipline-specific reproducibility projects.
+- Research culture initiatives.
+- Networks, communities of practice, or infrastructure services.
+
+Examples might include leading national initiatives, developing tools or software, delivering training programmes, operating shared infrastructures, supporting research transparency, or pioneering disciplinary approaches to reproducibility.
+We would be grateful if you could complete the short survey below and share details of any relevant activities that you are involved in or aware of.
+Please submit responses by [deadline].
+Thank you for your support.
+Best wishes,
+[Name]
+[Role]
+[Institution]
